@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FasoPulse — annotation</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand">FasoPulse <span>annotation</span></div>
+  <div id="progress"></div>
+  <select id="jump" title="Aller à un article"></select>
+  <button id="statsBtn" title="Statistiques (S)">Stats</button>
+</header>
+
+<main>
+  <section id="article">
+    <div id="split"></div>
+    <div id="section" class="muted"></div>
+    <h1 id="title"></h1>
+    <div id="meta" class="muted"></div>
+    <div id="note">
+      <label for="target">Cible de la position <span class="muted">(C)</span></label>
+      <input id="target" type="text" maxlength="300" placeholder="ex. « la suspension des partis politiques »">
+      <label class="check"><input id="unusable" type="checkbox"> Article inexploitable <span class="muted">(X)</span></label>
+    </div>
+    <div id="body"></div>
+  </section>
+
+  <section id="comments">
+    <div id="list"></div>
+    <div id="done" hidden>
+      <p>Article terminé.</p>
+      <p class="muted">Entrée : article suivant</p>
+    </div>
+  </section>
+</main>
+
+<footer id="keys">
+  <span><kbd>1</kbd> Favorable</span><span><kbd>2</kbd> Défavorable</span><span><kbd>3</kbd> Neutre</span><span><kbd>4</kbd> Hors-sujet</span>
+  <span><kbd>I</kbd> ironie</span><span><kbd>T</kbd> toxique</span><span><kbd>Entrée</kbd> valider</span>
+  <span><kbd>↑</kbd><kbd>↓</kbd> naviguer</span><span><kbd>N</kbd>/<kbd>P</kbd> article suivant / précédent</span><span><kbd>S</kbd> stats</span>
+  <span id="saved" class="muted"></span>
+</footer>
+
+<div id="statsPanel" hidden>
+  <div class="panel">
+    <h2>Statistiques</h2>
+    <div id="statsBody"></div>
+    <p class="muted">S ou Échap pour fermer</p>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

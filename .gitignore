@@ -1,0 +1,48 @@
+# Private data and artefacts: never versioned
+data/
+models/
+archive/
+logs/
+outputs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+cookies*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Model weights
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Local tooling (AI agents, editors)
+.claude/
+.opencode/
+.impeccable/
+CLAUDE.md
+AGENTS.md
+.vscode/
+.idea/

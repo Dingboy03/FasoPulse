@@ -1,0 +1,14 @@
+# Installation de développement : tous les paquets du dépôt en mode éditable.
+#   pip install -r requirements-dev.txt
+# fasopulse-common n'est déclaré dans aucun pyproject (il ne vient pas de PyPI) :
+# ce fichier fixe l'ordre d'installation à la place.
+# torch/transformers ne sont PAS inclus (lourds) : pour entraîner ou servir le vrai modèle,
+# ajouter les extras, ex. pip install -e "services/training[train]" -e "services/inference-api[model]".
+-e libs/common
+-e services/collector
+-e services/anonymizer
+-e services/annotation
+-e services/training
+-e services/inference-api
+-e services/evaluation
+-e services/mcp-server

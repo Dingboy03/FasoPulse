@@ -1,0 +1,279 @@
+{
+  "run_id": "majority",
+  "version": "v1",
+  "n_comments": 481,
+  "n_articles": 9,
+  "accuracy": 0.2807,
+  "macro_f1": 0.1096,
+  "macro_f1_ci": [
+    0.0757,
+    0.1522
+  ],
+  "per_class": {
+    "favorable": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 100
+    },
+    "defavorable": {
+      "precision": 0.2807,
+      "recall": 1.0,
+      "f1": 0.4383,
+      "support": 135
+    },
+    "neutre": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 105
+    },
+    "hors_sujet": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 141
+    }
+  },
+  "confusion": [
+    [
+      0,
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      135,
+      0,
+      0
+    ],
+    [
+      0,
+      105,
+      0,
+      0
+    ],
+    [
+      0,
+      141,
+      0,
+      0
+    ]
+  ],
+  "ironie_f1": null,
+  "toxique_f1": null,
+  "distribution": {
+    "all": {
+      "mean_mae": 33.1526,
+      "mean_max_abs": 66.3051,
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 18.6047,
+          "max_abs": 37.2093,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 31.25,
+          "max_abs": 62.5,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 28.125,
+          "max_abs": 56.25,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 33.3333,
+          "max_abs": 66.6667,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 44.1011,
+          "max_abs": 88.2022,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 30.0,
+          "max_abs": 60.0,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 46.875,
+          "max_abs": 93.75,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 28.2051,
+          "max_abs": 56.4103,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 37.8788,
+          "max_abs": 75.7576,
+          "n": 33
+        }
+      }
+    },
+    "on_topic": {
+      "mean_mae": 39.9979,
+      "mean_max_abs": 59.9969,
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 24.8062,
+          "max_abs": 37.2093,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 41.6667,
+          "max_abs": 62.5,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 34.4828,
+          "max_abs": 51.7241,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 42.1053,
+          "max_abs": 63.1579,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 48.9451,
+          "max_abs": 73.4177,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 30.6306,
+          "max_abs": 45.9459,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 60.8696,
+          "max_abs": 91.3043,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 27.5862,
+          "max_abs": 41.3793,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 48.8889,
+          "max_abs": 73.3333,
+          "n": 33
+        }
+      }
+    }
+  },
+  "distribution_pcc": {
+    "all": {
+      "mean_mae": 33.1526,
+      "mean_max_abs": 66.3051,
+      "mean_mae_ci": [
+        28.1011,
+        38.3599
+      ],
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 18.6047,
+          "max_abs": 37.2093,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 31.25,
+          "max_abs": 62.5,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 28.125,
+          "max_abs": 56.25,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 33.3333,
+          "max_abs": 66.6667,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 44.1011,
+          "max_abs": 88.2022,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 30.0,
+          "max_abs": 60.0,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 46.875,
+          "max_abs": 93.75,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 28.2051,
+          "max_abs": 56.4103,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 37.8788,
+          "max_abs": 75.7576,
+          "n": 33
+        }
+      }
+    },
+    "on_topic": {
+      "mean_mae": 39.9979,
+      "mean_max_abs": 59.9969,
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 24.8062,
+          "max_abs": 37.2093,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 41.6667,
+          "max_abs": 62.5,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 34.4828,
+          "max_abs": 51.7241,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 42.1053,
+          "max_abs": 63.1579,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 48.9451,
+          "max_abs": 73.4177,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 30.6306,
+          "max_abs": 45.9459,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 60.8696,
+          "max_abs": 91.3043,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 27.5862,
+          "max_abs": 41.3793,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 48.8889,
+          "max_abs": 73.3333,
+          "n": 33
+        }
+      }
+    }
+  },
+  "created_at": "2026-11-29T17:48:09"
+}

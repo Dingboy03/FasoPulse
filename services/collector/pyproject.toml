@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasopulse-collector"
+version = "0.1.0"
+description = "Collecte polie des articles et commentaires lefaso.net pour FasoPulse"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# fasopulse-common (libs/common) est requis mais volontairement absent d'ici :
+# il s'installe depuis le dépôt (pip install -e libs/common), jamais depuis PyPI.
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "lxml>=4.9",
+    "requests>=2.31",
+]
+
+[project.scripts]
+fasopulse-collect = "fasopulse_collector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

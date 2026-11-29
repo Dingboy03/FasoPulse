@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasopulse-evaluation"
+version = "0.1.0"
+description = "Évaluation des modèles FasoPulse : métriques, kappa, baselines, rapport (test gelé uniquement)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# Bibliothèque standard uniquement : les métriques sont codées et testées ici,
+# sans scikit-learn (cahier des charges §1). fasopulse-common, fasopulse-inference
+# et fasopulse-training sont requis mais s'installent depuis le dépôt
+# (pip install -e libs/common services/inference-api services/training),
+# jamais depuis PyPI : ils n'apparaissent donc pas dans dependencies.
+dependencies = []
+
+[project.optional-dependencies]
+# ZeroShotSentimentPredictor uniquement : jamais nécessaire pour MajorityPredictor,
+# RandomPredictor ni pour les tests.
+model = ["torch", "transformers"]
+
+[project.scripts]
+fasopulse-evaluation = "fasopulse_evaluation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

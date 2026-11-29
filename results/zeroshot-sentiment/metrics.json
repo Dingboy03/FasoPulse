@@ -1,0 +1,171 @@
+{
+  "run_id": "zeroshot-sentiment",
+  "version": "v1",
+  "n_comments": 481,
+  "n_articles": 9,
+  "accuracy": 0.2682,
+  "macro_f1": 0.1595,
+  "macro_f1_ci": [
+    0.1175,
+    0.2144
+  ],
+  "per_class": {
+    "favorable": {
+      "precision": 0.2388,
+      "recall": 0.16,
+      "f1": 0.1916,
+      "support": 100
+    },
+    "defavorable": {
+      "precision": 0.2741,
+      "recall": 0.8222,
+      "f1": 0.4111,
+      "support": 135
+    },
+    "neutre": {
+      "precision": 0.2222,
+      "recall": 0.019,
+      "f1": 0.0351,
+      "support": 105
+    },
+    "hors_sujet": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 141
+    }
+  },
+  "confusion": [
+    [
+      16,
+      83,
+      1,
+      0
+    ],
+    [
+      20,
+      111,
+      4,
+      0
+    ],
+    [
+      12,
+      91,
+      2,
+      0
+    ],
+    [
+      19,
+      120,
+      2,
+      0
+    ]
+  ],
+  "ironie_f1": null,
+  "toxique_f1": null,
+  "distribution": {
+    "all": {
+      "mean_mae": 24.6413,
+      "mean_max_abs": 48.0541,
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 12.7907,
+          "max_abs": 25.5814,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 25.0,
+          "max_abs": 50.0,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 17.1875,
+          "max_abs": 34.375,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 17.8571,
+          "max_abs": 35.7143,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 42.4157,
+          "max_abs": 79.7753,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 20.0,
+          "max_abs": 34.0,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 35.9375,
+          "max_abs": 71.875,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 21.7949,
+          "max_abs": 43.5897,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 28.7879,
+          "max_abs": 57.5758,
+          "n": 33
+        }
+      }
+    },
+    "on_topic": {
+      "mean_mae": 28.1805,
+      "mean_max_abs": 42.2707,
+      "per_article": {
+        "lefaso:147365": {
+          "mae": 17.0543,
+          "max_abs": 25.5814,
+          "n": 43
+        },
+        "lefaso:147439": {
+          "mae": 33.3333,
+          "max_abs": 50.0,
+          "n": 32
+        },
+        "lefaso:147831": {
+          "mae": 19.8994,
+          "max_abs": 29.8491,
+          "n": 32
+        },
+        "lefaso:147923": {
+          "mae": 21.4703,
+          "max_abs": 32.2055,
+          "n": 42
+        },
+        "lefaso:148044": {
+          "mae": 43.8819,
+          "max_abs": 65.8228,
+          "n": 178
+        },
+        "lefaso:148447": {
+          "mae": 15.8919,
+          "max_abs": 23.8378,
+          "n": 50
+        },
+        "lefaso:148584": {
+          "mae": 46.2862,
+          "max_abs": 69.4293,
+          "n": 32
+        },
+        "lefaso:149804": {
+          "mae": 19.0392,
+          "max_abs": 28.5588,
+          "n": 39
+        },
+        "lefaso:150084": {
+          "mae": 36.7677,
+          "max_abs": 55.1515,
+          "n": 33
+        }
+      }
+    }
+  },
+  "created_at": "2026-11-05T10:12:49"
+}

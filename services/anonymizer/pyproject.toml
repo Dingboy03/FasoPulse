@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasopulse-anonymizer"
+version = "0.1.0"
+description = "Pseudonymisation des auteurs et retrait des identifiants dans les corpus FasoPulse"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# Bibliothèque standard uniquement. fasopulse-common (libs/common) est requis mais
+# s'installe depuis le dépôt (pip install -e libs/common), jamais depuis PyPI.
+dependencies = []
+
+[project.scripts]
+fasopulse-anonymize = "fasopulse_anonymizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

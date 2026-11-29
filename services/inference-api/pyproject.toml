@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasopulse-inference"
+version = "0.1.0"
+description = "Prédiction de la répartition d'opinion d'un post et API HTTP d'agrégation (pourcentages uniquement)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# fastapi/uvicorn/pydantic : requis par le cahier des charges (§1).
+# fasopulse-common (libs/common) est requis mais s'installe depuis le dépôt
+# (pip install -e libs/common), jamais depuis PyPI : il n'apparaît donc pas ici.
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+# HFPredictor uniquement : jamais nécessaire pour FakePredictor ni pour les tests.
+model = ["torch", "transformers"]
+# Client de test de FastAPI (fastapi.testclient).
+test = ["httpx>=0.27"]
+
+[project.scripts]
+fasopulse-api = "fasopulse_inference.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

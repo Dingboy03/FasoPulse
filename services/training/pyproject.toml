@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasopulse-training"
+version = "0.1.0"
+description = "Préparation des données et entraînement du classifieur de position FasoPulse"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# T1 (data.py) n'utilise que la bibliothèque standard. fasopulse-common (libs/common)
+# est requis mais s'installe depuis le dépôt (pip install -e libs/common), jamais depuis PyPI.
+dependencies = []
+
+[project.optional-dependencies]
+# T2 seulement : pip install -e "services/training[train]"
+train = [
+    "torch>=2.1",
+    "transformers>=4.40",
+    "accelerate>=0.30",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+fasopulse-train = "fasopulse_training.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

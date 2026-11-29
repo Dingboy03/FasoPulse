@@ -1,0 +1,36 @@
+# FasoPulse: full environment, pinned versions.
+# Tested with Python 3.13 on Windows 11 (CPU).
+#
+#   python -m venv .venv && source .venv/bin/activate     (Windows: .venv\Scripts\activate)
+#   pip install -r requirements.txt
+#
+# Linux without a GPU: install the CPU build of torch first to avoid the CUDA dependencies:
+#   pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+
+# --- Collection
+beautifulsoup4==4.12.3
+lxml==5.3.0
+requests==2.34.2
+
+# --- Training and model
+torch==2.9.1
+transformers==5.17.0
+accelerate==1.15.0
+numpy==2.5.4
+
+# --- Inference API and MCP server
+fastapi==0.141.1
+uvicorn==0.41.0
+pydantic==2.14.2
+httpx==0.28.1
+mcp==1.30.0
+
+# --- Repository packages (editable mode; fasopulse-common first)
+-e libs/common
+-e services/collector
+-e services/anonymizer
+-e services/annotation
+-e services/training
+-e services/inference-api
+-e services/evaluation
+-e services/mcp-server
